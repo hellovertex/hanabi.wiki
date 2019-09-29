@@ -19,7 +19,7 @@
   * `chmod +x dropbox_uploader.sh`
   * execute (will configure on first run):
   * `./dropbox_uploader.sh`
- - Synchronize tfevent files via:
+Synchronize tfevent files via:
   * `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
   * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
 
