@@ -1,0 +1,25 @@
+# Tensorboard with Dropbox
+
+**Client requirements** (To open tensorboard logs from Dropbox):
+ - `sudo apt-get install nautilus-dropbox`
+ - Login with Dropbox account linked to Hanabi:
+ - `dropbox start -i` [to install the daemon if necessary]
+ - Goto Dropbox folder:
+ - `cd ~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/GPU/`
+ - Run tensorboard from inside dropbox:
+ - tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223
+
+**Server requirements** (Synchronize running training logs with Dropbox):
+ - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [Recommended]:
+  * `git clone https://github.com/andreafabrizi/Dropbox-Uploader.git`
+  * `cd Dropbox-Uploader`
+  * give execution permission:
+  * chmod +x dropbox_uploader.sh
+  * execute (will configure on first run):
+  * `./dropbox_uploader.sh`
+ - Synchronize tfevent files via:
+  * one time: `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
+  * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
+
+ - _or_, if you have Dropbox installed you can use watch + rsync:
+  * e.g. `watch -n 5 rsync -avu --delete "/TRAINPATH/*tfevents*" "DROPBOXPATH"`
