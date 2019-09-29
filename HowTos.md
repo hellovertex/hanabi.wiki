@@ -14,7 +14,7 @@
   * `git clone https://github.com/andreafabrizi/Dropbox-Uploader.git`
   * `cd Dropbox-Uploader`
   * give execution permission:
-  * chmod +x dropbox_uploader.sh
+  * `chmod +x dropbox_uploader.sh`
   * execute (will configure on first run):
   * `./dropbox_uploader.sh`
  - Synchronize tfevent files via:
