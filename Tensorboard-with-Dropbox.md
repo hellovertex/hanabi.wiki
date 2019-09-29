@@ -5,7 +5,7 @@
  - Goto Dropbox folder:
  - `cd ~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/GPU/`
  - Run tensorboard from inside dropbox:
- - tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223
+ - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223`
 
 **Server requirements** (Synchronize running training logs with Dropbox):
  - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [Recommended]:
