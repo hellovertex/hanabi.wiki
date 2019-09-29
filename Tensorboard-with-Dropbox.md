@@ -4,10 +4,8 @@ If you havent installed Dropbox yet, on Ubuntu you can run
  - `sudo apt-get install nautilus-dropbox`
  - Login with Dropbox account linked to Hanabi:
  - `dropbox start -i` [to install the daemon if necessary]
-
-Goto Dropbox folder:
  - `cd ~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/GPU/`
- - Run tensorboard from inside dropbox:
+and run tensorboard from inside dropbox:
  - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223`
 
 ***
