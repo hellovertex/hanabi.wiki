@@ -9,7 +9,7 @@
 
 **Server requirements** (Synchronize running training logs with Dropbox):
 
- - _either_ [Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
+ _either_ [Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
 
 ***
 
@@ -27,5 +27,5 @@
 
 ***
 
- - _or_, if you have Dropbox installed you can use watch + rsync:
+_or_, if you have Dropbox installed you can use watch + rsync:
   * e.g. `watch -n 5 rsync -avu --delete "/TRAINPATH/*tfevents*" "DROPBOXPATH"`
