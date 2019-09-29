@@ -29,7 +29,7 @@ Synchronize tfevent files via:
 
 [Note that tensorboard only requires the events.out.tfevents.<XYZ>  file stored in train/]
 
- - e.g `./dropbox_uploader.sh -p upload '/home/hellovertex/Documents/hanabi_training/tensorboard/ppo/CPU/train/events.out.tfevents.1569761782.hellovertex-XPS-15-9550.13756.4.v2' '/Hanabi Reinforcement Learning/tensorboards/Sascha/ppo/CPU/'`
+ - e.g `./dropbox_uploader.sh upload '/home/hellovertex/Documents/hanabi_training/tensorboard/ppo/CPU/train/events.out.tfevents.1569761782.hellovertex-XPS-15-9550.13756.4.v2' '/Hanabi Reinforcement Learning/tensorboards/Sascha/ppo/CPU/'`
 
 _**or**_, if you have Dropbox installed you can use watch + rsync:
   * e.g. `watch -n 5 rsync -avu --delete "/TRAINPATH/*tfevents*" "DROPBOXPATH"`
