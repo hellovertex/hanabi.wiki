@@ -20,7 +20,8 @@
  - Synchronize tfevent files via:
   * `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
   * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
-Note that tensorboard only requires the events.out.tfevents.XYZ files
+
+Note that tensorboard only requires the events.out.tfevents.<XYZ>  file stored in train/
 ***
 
  - _or_, if you have Dropbox installed you can use watch + rsync:
