@@ -1,5 +1,3 @@
-# Tensorboard with Dropbox
-
 **Client requirements** (To open tensorboard logs from Dropbox):
  - `sudo apt-get install nautilus-dropbox`
  - Login with Dropbox account linked to Hanabi:
