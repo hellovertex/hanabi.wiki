@@ -12,6 +12,7 @@
  _either_ [Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
 
 ***
+Install:
 
   * `git clone https://github.com/andreafabrizi/Dropbox-Uploader.git`
   * `cd Dropbox-Uploader`
@@ -19,6 +20,7 @@
   * `chmod +x dropbox_uploader.sh`
   * execute (will configure on first run):
   * `./dropbox_uploader.sh`
+
 Synchronize tfevent files via:
   * `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
   * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
