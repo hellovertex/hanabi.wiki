@@ -9,6 +9,7 @@
 
 **Server requirements** (Synchronize running training logs with Dropbox):
  - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
+Note that tensorboard only requires the events.out.tfevents.<XYZ>  file stored in train/
 ***
 
   * `git clone https://github.com/andreafabrizi/Dropbox-Uploader.git`
@@ -21,7 +22,6 @@
   * `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
   * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
 
-_Note that tensorboard only requires the events.out.tfevents.<XYZ>  file stored in train/_
 ***
 
  - _or_, if you have Dropbox installed you can use watch + rsync:
