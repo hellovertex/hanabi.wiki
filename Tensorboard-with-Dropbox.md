@@ -8,7 +8,7 @@
  - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223`
 
 **Server requirements** (Synchronize running training logs with Dropbox):
- - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [Recommended]:
+ - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
 ***
 
   * `git clone https://github.com/andreafabrizi/Dropbox-Uploader.git`
@@ -21,7 +21,7 @@
   * one time: `./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
   * periodically every 60 seconds using watch: `watch -n 60 ./dropbox_uploader.sh upload <LOCAL_FILE/DIR> <REMOTE_FILE/DIR>`
 
- - _or_, if you have Dropbox installed you can use watch + rsync:
 ***
 
+ - _or_, if you have Dropbox installed you can use watch + rsync:
   * e.g. `watch -n 5 rsync -avu --delete "/TRAINPATH/*tfevents*" "DROPBOXPATH"`
