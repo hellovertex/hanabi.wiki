@@ -7,8 +7,10 @@ If you havent installed Dropbox yet, on Ubuntu you can run
  - `cd ~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/GPU/`
 
 and run tensorboard from inside dropbox:
- - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223`
+ - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/GPU/' --port 2223`
 
+or equivalently 
+ - `tensorboard --logdir . --port 2223` from within the directory with the tfevent file
 ***
 
 **Server** (Synchronize running training logs with Dropbox):
