@@ -8,7 +8,7 @@
  - `tensorboard --logdir '~/Dropbox/Hanabi\ Reinforcement\ Learning/tensorboards/Sascha/ppo/CPU/' --port 2223`
 
 **Server requirements** (Synchronize running training logs with Dropbox):
- - _either_ ([Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
+ - _either_ [Dropbox-Uploader](https://github.com/andreafabrizi/Dropbox-Uploader) from andreafabrizi [No Dropbox client required]:
 
 [Note that tensorboard only requires the events.out.tfevents.<XYZ>  file stored in train/]
 ***
